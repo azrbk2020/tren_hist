@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1E3A5F"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="none" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="4"/>
+  <!-- Open historical book / codex emblem -->
+  <path d="M128 164c42 0 92 14 128 38 36-24 86-38 128-38v192c-42 0-92 14-128 38-36-24-86-38-128-38V164z" fill="#F8FAFC" fill-opacity="0.96"/>
+  <path d="M256 202v192" stroke="#1E3A5F" stroke-width="6" stroke-linecap="round"/>
+  <!-- Architectural arch lines inside pages -->
+  <path d="M164 212h60M164 244h60M164 276h48M288 212h60M288 244h60M288 276h48" stroke="#1E3A5F" stroke-width="10" stroke-linecap="round"/>
+  <!-- Academic seal crest -->
+  <circle cx="256" cy="126" r="24" fill="#B91C1C"/>
+  <path d="M244 126l8 8 16-16" fill="none" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

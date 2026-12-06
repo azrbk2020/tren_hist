@@ -1,0 +1,6 @@
+{
+  "name": "История России — ЕГЭ 2027",
+  "description": "Интеллектуальное PWA-приложение для системной подготовки к ЕГЭ по истории России 2027 года по методу Лейтнера с адаптивным повторением и аналитикой знаний.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
