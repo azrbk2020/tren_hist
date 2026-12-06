@@ -7,7 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
-    base: '/tren_hist/' 
+    base: '/tren_hist/', 
     plugins: [
       react(),
       tailwindcss(),
